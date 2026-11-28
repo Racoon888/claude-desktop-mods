@@ -1,0 +1,19 @@
+﻿{
+  "name": "desktop-mods",
+  "owner": { "name": "Mod author" },
+  "metadata": {
+    "description": "Claude Code mods for the desktop app: a Research button, a Reprompt button, and a code font."
+  },
+  "plugins": [
+    {
+      "name": "reprompt",
+      "source": "./reprompt",
+      "description": "Research and Reprompt buttons above the prompt box (desktop app only): turn topics into a deep research prompt, and rewrite a draft with the conversation, attachments and a Q and A."
+    },
+    {
+      "name": "code-font",
+      "source": "./code-font",
+      "description": "Draws message text and headings in the app's code font (desktop app only)."
+    }
+  ]
+}

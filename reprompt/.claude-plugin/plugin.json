@@ -1,0 +1,6 @@
+{
+  "name": "reprompt",
+  "version": "0.1.0",
+  "description": "A Reprompt button above the prompt box: rewrites your draft using the conversation so it makes sense and is more detailed.",
+  "types": "./types/index.d.ts"
+}
