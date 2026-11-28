@@ -9,12 +9,12 @@ Two Claude Code mods for the Claude desktop app's Code tab. They act only when t
 
 ## Install
 
-Replace `<owner>/<repo>` with this repository's GitHub path. The marketplace is named `desktop-mods`.
+The marketplace is named `desktop-mods`.
 
 In a Claude Code session at the prompt:
 
 ```text
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add Racoon888/claude-desktop-mods
 /plugin install reprompt@desktop-mods
 /plugin install code-font@desktop-mods
 ```
@@ -22,12 +22,12 @@ In a Claude Code session at the prompt:
 Or from a shell, with no session:
 
 ```bash
-claude plugin marketplace add <owner>/<repo>
+claude plugin marketplace add Racoon888/claude-desktop-mods
 claude plugin install reprompt@desktop-mods --scope user
 claude plugin install code-font@desktop-mods --scope user
 ```
 
-In the desktop app, where `/plugin` may not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `<owner>/<repo>`, then **Add plugin**.
+In the desktop app, where `/plugin` may not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `Racoon888/claude-desktop-mods`, then **Add plugin**.
 
 User scope makes the mods available in every session on that computer; a session that is already open needs `/reload-plugins`. This repository is public, so installing needs no GitHub account or credentials.
 
